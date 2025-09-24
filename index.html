@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tayyab Tahir – Portfolio</title>
+  <meta name="description" content="Portfolio website of Tayyab Tahir showcasing projects, skills, and contact details." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip to main for keyboard users -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>Tayyab Tahir</h1>
+
+      <!-- Mobile menu button -->
+      <button class="nav-toggle" aria-controls="primary-menu" aria-expanded="false">
+        <span class="visually-hidden">Toggle navigation</span> ☰
+      </button>
+
+      <!-- aria-label matches CSS selectors -->
+      <nav role="navigation" aria-label="Primary">
+        <ul id="primary-menu">
+          <li><a href="#about-me">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main id="main">
+    <!-- About Me Section -->
+    <section id="about-me">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I am a full stack developer with skills in React, Angular, ASP.NET Core, .NET MVC, and Web API. I build
+          scalable, secure, and maintainable applications using clean architecture principles. With experience in Entity
+          Framework and SQL Server, I create efficient and optimized database solutions. I also design responsive
+          user interfaces and integrate AI-powered features to enhance applications. I work effectively in Agile teams,
+          bringing strong problem-solving and collaboration skills. My passion is using modern technologies to deliver
+          high-quality, user-focused software.
+        </p>
+        <figure>
+          <img src="images/profile.jpg" alt="Portrait of Tayyab Tahir" />
+          <figcaption>Full-stack developer based in Pakistan.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+
+        <!-- Optional filter toolbar (handled by script.js) -->
+        <div class="project-filters" role="toolbar" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-current="true">All</button>
+          <button type="button" data-filter="web">Web</button>
+          <button type="button" data-filter="ui">UI</button>
+          <button type="button" data-filter="api">API</button>
+        </div>
+
+        <article class="project" data-category="web,ui">
+          <h3>Project One</h3>
+          <figure>
+            <img src="images/project1.jpg" alt="Screenshot of Project One website" />
+            <figcaption>A responsive web app built with HTML, CSS, and JavaScript.</figcaption>
+          </figure>
+          <p>Short description of the project goes here.</p>
+        </article>
+
+        <article class="project" data-category="api,web">
+          <h3>Project Two</h3>
+          <figure>
+            <img src="images/project2.jpg" alt="Screenshot of Project Two application" />
+            <figcaption>Interactive UI with modern JavaScript features.</figcaption>
+          </figure>
+          <p>Short description of the project goes here.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>HTML5 & Semantic Markup</li>
+          <li>CSS3 (Flexbox, Grid)</li>
+          <li>JavaScript (ES6+)</li>
+          <li>Accessibility & SEO</li>
+          <li>Git & GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <form action="#" method="post" aria-describedby="contact-help">
+          <p id="contact-help">All fields marked with * are required.</p>
+
+          <label for="name">Name *</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Tayyab Tahir. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Link your JS (defer = runs after HTML parsed) -->
+  <script src="script.js" defer></script>
+</body>
+</html>
